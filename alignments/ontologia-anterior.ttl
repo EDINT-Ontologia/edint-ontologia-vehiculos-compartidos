@@ -1,0 +1,38 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix edintvehcom: <https://edint.es/def/vehiculos-compartidos#> .
+@prefix old: <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#> .
+@prefix schema: <http://schema.org/> .
+
+# Alineamiento entre la ontología anterior <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica>
+# y la Ontología EDINT de Vehículos Compartidos <https://edint.es/def/vehiculos-compartidos>.
+# skos:exactMatch = mismo significado; skos:closeMatch = equivalente aproximado.
+# Los términos antiguos sin equivalente no aparecen aquí; están marcados como
+# owl:deprecated en el repositorio de la ontología antigua.
+
+<https://edint.es/def/vehiculos-compartidos/alignments/ontologia-anterior>
+    rdfs:label "Alineamiento con la ontología anterior"@es , "Alignment with the previous ontology"@en ;
+    dcterms:source <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica> , <https://edint.es/def/vehiculos-compartidos> ;
+    dcterms:created "2026-11-28"^^xsd:date .
+
+old:Anclaje skos:exactMatch edintvehcom:Dock .
+old:Bicicleta skos:closeMatch edintvehcom:SharedVehicle .
+old:EstacionBicicleta skos:closeMatch edintvehcom:SharedVehicleStation .
+old:ObservacionEstacion skos:closeMatch edintvehcom:DockObservation .
+old:PropiedadEstacion skos:closeMatch edintvehcom:DockProperty .
+old:PuntoPaso skos:exactMatch edintvehcom:Waypoint .
+old:Trayecto skos:exactMatch edintvehcom:Route .
+old:estadoAnclaje skos:exactMatch edintvehcom:dockState .
+old:estadoBicicleta skos:closeMatch edintvehcom:vehicleState .
+old:estadoEstacion skos:exactMatch edintvehcom:stationState .
+old:tieneAnclajeDestino skos:exactMatch edintvehcom:destinationDock .
+old:tieneAnclajeOrigen skos:exactMatch edintvehcom:originDock .
+old:tieneAsociadoAnclaje skos:exactMatch edintvehcom:hasDock .
+old:tieneAsociadoBicicleta skos:closeMatch edintvehcom:madeByVehicle .
+old:tieneAsociadoPuntoDePaso skos:exactMatch edintvehcom:hasWaypoint .
+old:fechaPaso skos:exactMatch edintvehcom:passingDateTime .
+old:orden skos:exactMatch edintvehcom:order .
+old:anclajesLibres skos:exactMatch edintvehcom:numberEmptyDocks .
+old:anclajesOcupados skos:exactMatch edintvehcom:numberOccupiedDocks .
