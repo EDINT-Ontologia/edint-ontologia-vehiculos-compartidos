@@ -723,16 +723,16 @@
 
 <https://astrea.linkeddata.es/shapes#b6f7c1dfc727daec6b16a41f3f8a1127> a sh:PropertyShape ;
     rdfs:label "Date when the station is officially tested, certified, and put into active service.",
-        "comissionning date"@en,
+        "commissionning date"@en,
         "Fecha en que la estación es certificada y puesta en servicio oficialmente."@es,
         "fecha de alta"@es ;
     sh:datatype xsd:date ;
     sh:description "Date when the station is officially tested, certified, and put into active service.",
         "Fecha en que la estación es certificada y puesta en servicio oficialmente."@es ;
-    sh:name "comissionning date"@en,
+    sh:name "commissionning date"@en,
         "fecha de alta"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path :comissioningDate ;
+    sh:path :commissioningDate ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#d592ab7a0ee478cb1317dce41d709f17> a sh:PropertyShape ;
