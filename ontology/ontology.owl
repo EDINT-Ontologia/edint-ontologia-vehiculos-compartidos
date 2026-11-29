@@ -840,14 +840,14 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
-    <!-- https://edint.es/def/vehiculos-compartidos#comissioningDate -->
+    <!-- https://edint.es/def/vehiculos-compartidos#commissioningDate -->
 
-    <owl:DatatypeProperty rdf:about="https://edint.es/def/vehiculos-compartidos#comissioningDate">
+    <owl:DatatypeProperty rdf:about="https://edint.es/def/vehiculos-compartidos#commissioningDate">
         <rdfs:domain rdf:resource="https://edint.es/def/vehiculos-compartidos#SharedVehicleStation"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
         <rdfs:comment>Date when the station is officially tested, certified, and put into active service.</rdfs:comment>
         <rdfs:comment xml:lang="es">Fecha en que la estación es certificada y puesta en servicio oficialmente.</rdfs:comment>
-        <rdfs:label xml:lang="en">comissionning date</rdfs:label>
+        <rdfs:label xml:lang="en">commissionning date</rdfs:label>
         <rdfs:label xml:lang="es">fecha de alta</rdfs:label>
     </owl:DatatypeProperty>
     
