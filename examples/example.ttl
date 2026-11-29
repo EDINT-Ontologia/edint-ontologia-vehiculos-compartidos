@@ -94,14 +94,14 @@
     schema:manufacturer :OrgMobilityES ;
     :operatedBy :OrgBikeShare ;
     :stationState :StationStateOperational ;
-    :comissioningDate "2024-01-15"^^xsd:date ;
+    :commissioningDate "2024-01-15"^^xsd:date ;
     :hasDock :DockPlazaMayor1 , :DockPlazaMayor2 , :DockPlazaMayor3 .
 
 :StationGranVia a :SharedVehicleStation ;
     rdfs:label "Estación Gran Vía"@es ;
     :operatedBy :OrgMobilityES ;
     :stationState :StationStateOperational ;
-    :comissioningDate "2024-03-01"^^xsd:date ;
+    :commissioningDate "2024-03-01"^^xsd:date ;
     :hasDock :DockGranVia1 , :DockGranVia2 .
 
 # ===================================================================
