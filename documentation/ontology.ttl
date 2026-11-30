@@ -23,6 +23,7 @@
                                               <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
                                               <http://purl.org/dc/terms/modified> "2026-09-17"^^xsd:date ;
                                               <http://purl.org/dc/terms/publisher> _:genid5 ;
+                                              <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica> ;
                                               <http://purl.org/dc/terms/title> "EDINT Shared Vehicle Systems Ontology"@en ,
                                                                                "Ontología EDINT de Sistemas de Vehículos Compartidos"@es ;
                                               <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintvehcom" ;
@@ -184,6 +185,10 @@ _:genid14 rdfs:label "QUDT"@en ,
 
 ###  http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/title
@@ -659,14 +664,14 @@ xsd:gYearMonth rdf:type rdfs:Datatype .
                         "fecha de baja"@es .
 
 
-###  https://edint.es/def/vehiculos-compartidos#comissioningDate
-:comissioningDate rdf:type owl:DatatypeProperty ;
-                  rdfs:domain :SharedVehicleStation ;
-                  rdfs:range xsd:date ;
-                  rdfs:comment "Fecha en que la estación es certificada y puesta en servicio oficialmente."@es ,
-                               "Date when the station is officially tested, certified, and put into active service." ;
-                  rdfs:label "comissionning date"@en ,
-                             "fecha de alta"@es .
+###  https://edint.es/def/vehiculos-compartidos#commissioningDate
+:commissioningDate rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :SharedVehicleStation ;
+                   rdfs:range xsd:date ;
+                   rdfs:comment "Fecha en que la estación es certificada y puesta en servicio oficialmente."@es ,
+                                "Date when the station is officially tested, certified, and put into active service." ;
+                   rdfs:label "commissionning date"@en ,
+                              "fecha de alta"@es .
 
 
 ###  https://edint.es/def/vehiculos-compartidos#order
