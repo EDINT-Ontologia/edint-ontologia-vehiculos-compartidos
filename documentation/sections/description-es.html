@@ -19,7 +19,7 @@ Un trayecto puede tener una serie de <a href="#Waypoint">puntos de paso</a>.Adic
 <h3>3.1 Ejemplos de uso<span class="backlink"> volver a <a href="#toc">&iacute;ndice</a></span></h3>
 
 <span class="markdown">
-  Para representar una estación de vehículos compartidos se crea una instancia de la clase <a href="#SharedVehicleStation">edintvehcom:SharedVehicleStation</a> con las propiedades <a href="http://purl.org/dc/terms/identifier">dct:identifier</a> (identificador de la estación), <a href="https://schema.org/name">schema:name</a> (nombre de la estación), <a href="https://schema.org/address">schema:address</a> (dirección de la estación) y <a href="#comissioningDate">edintvehcom:comissioningDate</a> (fecha de alta). Asimismo, se enlaza la estación mediante la propiedad <a href="#stationState">edintvehcom:stationState</a> con el concepto SKOS correspondiente del esquema de estados de estación, que en el ejemplo es una estación operativa; con la organización que la opera mediante <a href="#operatedBy">edintvehcom:operatedBy</a>, y con sus anclajes mediante <a href="#hasDock">edintvehcom:hasDock</a>.
+  Para representar una estación de vehículos compartidos se crea una instancia de la clase <a href="#SharedVehicleStation">edintvehcom:SharedVehicleStation</a> con las propiedades <a href="http://purl.org/dc/terms/identifier">dct:identifier</a> (identificador de la estación), <a href="https://schema.org/name">schema:name</a> (nombre de la estación), <a href="https://schema.org/address">schema:address</a> (dirección de la estación) y <a href="#commissioningDate">edintvehcom:commissioningDate</a> (fecha de alta). Asimismo, se enlaza la estación mediante la propiedad <a href="#stationState">edintvehcom:stationState</a> con el concepto SKOS correspondiente del esquema de estados de estación, que en el ejemplo es una estación operativa; con la organización que la opera mediante <a href="#operatedBy">edintvehcom:operatedBy</a>, y con sus anclajes mediante <a href="#hasDock">edintvehcom:hasDock</a>.
 </span>
 <pre><textarea style="resize:none" readonly id="code1" name="code" rows="25" cols="100">
 &lt;https://example.org/Organization/operador-municipal-01&gt; a schema:Organization ;
@@ -29,7 +29,7 @@ Un trayecto puede tener una serie de <a href="#Waypoint">puntos de paso</a>.Adic
   dct:identifier &quot;EST-001&quot; ;
   schema:name &quot;Puerta del Sol&quot;@es ;
   schema:address &quot;Puerta del Sol, 1, Madrid&quot;@es ;
-  edintvehcom:comissioningDate &quot;2024-03-15&quot;^^xsd:date ;
+  edintvehcom:commissioningDate &quot;2024-03-15&quot;^^xsd:date ;
   edintvehcom:stationState &lt;https://edint.es/kos/StationState/Operative&gt; ;
   edintvehcom:operatedBy &lt;https://example.org/Organization/operador-municipal-01&gt; ;
   edintvehcom:hasDock &lt;https://example.org/Dock/anclaje-001-01&gt; ,
@@ -64,7 +64,7 @@ Un trayecto puede tener una serie de <a href="#Waypoint">puntos de paso</a>.Adic
 </script>
 
 <span class="markdown">
-  Para representar un vehículo compartido se crea una instancia de la clase <a href="#SharedVehicle">edintvehcom:SharedVehicle</a>. En el ejemplo se especifica su identificador, su tipo de vehículo mediante <a href="https://edint.es/def/censovehiculos#vehicleType">edintveh:vehicleType</a>, su tipo de sistema de propulsión mediante <a href="#propulsionSystemType">edintvehcom:propulsionSystemType</a>, su estado mediante <a href="#vehicleState">edintvehcom:vehicleState</a> y su fabricante mediante <a href="https://schema.org/manufacturer">schema:manufacturer</a>. Las propiedades <a href="#propulsionSystemType">edintvehcom:propulsionSystemType</a> y <a href="#vehicleState">edintvehcom:vehicleState</a> enlazan con los conceptos SKOS correspondientes; en este caso se representa una bicicleta eléctrica en estado activo.
+  Para representar un vehículo compartido se crea una instancia de la clase <a href="#SharedVehicle">edintvehcom:SharedVehicle</a>. En el ejemplo se especifica su identificador, su tipo de vehículo mediante <a href="https://edint.es/def/censo-vehiculos#vehicleType">edintveh:vehicleType</a>, su tipo de sistema de propulsión mediante <a href="#propulsionSystemType">edintvehcom:propulsionSystemType</a>, su estado mediante <a href="#vehicleState">edintvehcom:vehicleState</a> y su fabricante mediante <a href="https://schema.org/manufacturer">schema:manufacturer</a>. Las propiedades <a href="#propulsionSystemType">edintvehcom:propulsionSystemType</a> y <a href="#vehicleState">edintvehcom:vehicleState</a> enlazan con los conceptos SKOS correspondientes; en este caso se representa una bicicleta eléctrica en estado activo.
 </span>
 <pre><textarea style="resize:none" readonly id="code3" name="code" rows="25" cols="100">
 &lt;https://example.org/Organization/fabricante-vehiculos-01&gt; a schema:Organization ;

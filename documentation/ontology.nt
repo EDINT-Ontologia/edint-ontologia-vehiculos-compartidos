@@ -26,6 +26,7 @@ _:genid4 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" .
 _:genid5 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "FEMP" .
 _:genid5 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
+<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica> .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/title> "EDINT Shared Vehicle Systems Ontology"@en .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/title> "Ontología EDINT de Sistemas de Vehículos Compartidos"@es .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintvehcom" .
@@ -146,6 +147,9 @@ _:genid14 <http://www.w3.org/2000/01/rdf-schema#label> "QUDT"@en .
 # 
 # http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/title
 <http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -594,14 +598,14 @@ _:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <https://edint.es/def/vehiculos-compartidos#closureDate> <http://www.w3.org/2000/01/rdf-schema#label> "closure date"@en .
 <https://edint.es/def/vehiculos-compartidos#closureDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de baja"@es .
 # 
-# https://edint.es/def/vehiculos-compartidos#comissioningDate
-<https://edint.es/def/vehiculos-compartidos#comissioningDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://edint.es/def/vehiculos-compartidos#comissioningDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> .
-<https://edint.es/def/vehiculos-compartidos#comissioningDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
-<https://edint.es/def/vehiculos-compartidos#comissioningDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Fecha en que la estación es certificada y puesta en servicio oficialmente."@es .
-<https://edint.es/def/vehiculos-compartidos#comissioningDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date when the station is officially tested, certified, and put into active service." .
-<https://edint.es/def/vehiculos-compartidos#comissioningDate> <http://www.w3.org/2000/01/rdf-schema#label> "comissionning date"@en .
-<https://edint.es/def/vehiculos-compartidos#comissioningDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de alta"@es .
+# https://edint.es/def/vehiculos-compartidos#commissioningDate
+<https://edint.es/def/vehiculos-compartidos#commissioningDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://edint.es/def/vehiculos-compartidos#commissioningDate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://edint.es/def/vehiculos-compartidos#SharedVehicleStation> .
+<https://edint.es/def/vehiculos-compartidos#commissioningDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/vehiculos-compartidos#commissioningDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Fecha en que la estación es certificada y puesta en servicio oficialmente."@es .
+<https://edint.es/def/vehiculos-compartidos#commissioningDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Date when the station is officially tested, certified, and put into active service." .
+<https://edint.es/def/vehiculos-compartidos#commissioningDate> <http://www.w3.org/2000/01/rdf-schema#label> "commissionning date"@en .
+<https://edint.es/def/vehiculos-compartidos#commissioningDate> <http://www.w3.org/2000/01/rdf-schema#label> "fecha de alta"@es .
 # 
 # https://edint.es/def/vehiculos-compartidos#order
 <https://edint.es/def/vehiculos-compartidos#order> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .

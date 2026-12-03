@@ -333,6 +333,9 @@
   "@id" : "http://purl.org/dc/terms/publisher",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/dc/terms/replaces",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/title",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
@@ -1300,6 +1303,9 @@
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid5"
   } ],
+  "http://purl.org/dc/terms/replaces" : [ {
+    "@id" : "http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica"
+  } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
     "@value" : "EDINT Shared Vehicle Systems Ontology"
@@ -1562,7 +1568,7 @@
     "@id" : "http://www.w3.org/2001/XMLSchema#date"
   } ]
 }, {
-  "@id" : "https://edint.es/def/vehiculos-compartidos#comissioningDate",
+  "@id" : "https://edint.es/def/vehiculos-compartidos#commissioningDate",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "es",
@@ -1575,7 +1581,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "comissionning date"
+    "@value" : "commissionning date"
   }, {
     "@language" : "es",
     "@value" : "fecha de alta"
