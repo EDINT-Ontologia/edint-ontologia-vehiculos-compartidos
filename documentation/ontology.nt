@@ -1,9 +1,9 @@
 <https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/vehiculos-compartidos/0.1.1> .
+<https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/vehiculos-compartidos/0.1.2> .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es el de representar los datos de sistemas de vehículos compartidos. Los modelos de sistemas representados incluyen: (1)  Basados en estaciones con sensores en sus anclajes y (2) Libres, es decir aquellos sistemas que permiten que el vehículo se encuentre en algún lugar de aparcamiento permitido y que son ubicados a través de sus datos geoespaciales. "@en .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es el de representar los datos de sistemas de vehículos compartidos. Los modelos de sistemas representados incluyen: (1)  Basados en estaciones con sensores en sus anclajes y (2) Libres, es decir aquellos sistemas que permiten que el vehículo se encuentre en algún lugar de aparcamiento permitido y que son ubicados a través de sus datos geoespaciales. "@es .
-<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Shared Vehicle Systems Ontology. EDINT. Revision: v0.1.1."@en .
-<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Sistemas de Vehículos Compartidos. EDINT. Revisión: v0.1.1."@es .
+<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Shared Vehicle Systems Ontology. EDINT. Revision: v0.1.2."@en .
+<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Sistemas de Vehículos Compartidos. EDINT. Revisión: v0.1.2."@es .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/created> "2026-05-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -19,9 +19,9 @@ _:genid4 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid4 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/description> "La ontología de Vehículos Compartidos representa los datos de sistemas de vehículos compartidos. Los modelos de sistemas representados incluyen: (1) Basados en estaciones con sensores en sus anclajes y (2) Libres, es decir aquellos sistemas que permiten que el vehículo se encuentre en algún lugar de aparcamiento permitido y que son ubicados a través de sus datos geoespaciales. Además, se representan datos de los trayectos realizados por estos vehículos incluyendo el punto de origen y de destino."@es .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/description> "The Shared Vehicles ontology represents data from shared vehicle systems. The system models represented include: (1) Station-based systems with sensors at their docking points and (2) Free-floating systems, that is, those systems that allow the vehicle to be located in a permitted parking spot and are identified through their geospatial data. In addition, data on the journeys made by these vehicles, including their origin and destination points, are represented."@en .
-<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/issued> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/modified> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/vehiculos-compartidos> <http://purl.org/dc/terms/publisher> _:genid5 .
 _:genid5 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -35,8 +35,8 @@ _:genid5 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2000/01/rdf-schema#comment> "The Shared Vehicles ontology represents data from shared vehicle systems. The system models represented include: (1) Station-based systems with sensors at their docking points and (2) Free-floating systems, that is, those systems that allow the vehicle to be located in a permitted parking spot and are identified through their geospatial data.\nIn addition, data on the journeys made by these vehicles, including their origin and destination points, are represented."@en .
 <https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2000/01/rdf-schema#label> "Shared Vehicles"@en .
 <https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2000/01/rdf-schema#label> "Vehículos Compartidos"@es .
-<https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos/releases/tag/v0.1.0> .
-<https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
+<https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos/releases/tag/v0.1.1> .
+<https://edint.es/def/vehiculos-compartidos> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.2" .
 <https://edint.es/def/vehiculos-compartidos> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos> .
 <https://edint.es/def/vehiculos-compartidos> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/vehiculos-compartidos> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .

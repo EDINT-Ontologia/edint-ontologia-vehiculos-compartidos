@@ -7,11 +7,11 @@
 @base <https://edint.es/def/vehiculos-compartidos#> .
 
 <https://edint.es/def/vehiculos-compartidos> rdf:type owl:Ontology ;
-                                              owl:versionIRI <https://edint.es/def/vehiculos-compartidos/0.1.1> ;
+                                              owl:versionIRI <https://edint.es/def/vehiculos-compartidos/0.1.2> ;
                                               <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es el de representar los datos de sistemas de vehículos compartidos. Los modelos de sistemas representados incluyen: (1)  Basados en estaciones con sensores en sus anclajes y (2) Libres, es decir aquellos sistemas que permiten que el vehículo se encuentre en algún lugar de aparcamiento permitido y que son ubicados a través de sus datos geoespaciales. "@en ,
                                                                                   "El propósito de esta ontología es el de representar los datos de sistemas de vehículos compartidos. Los modelos de sistemas representados incluyen: (1)  Basados en estaciones con sensores en sus anclajes y (2) Libres, es decir aquellos sistemas que permiten que el vehículo se encuentre en algún lugar de aparcamiento permitido y que son ubicados a través de sus datos geoespaciales. "@es ;
-                                              <http://purl.org/dc/terms/bibliographicCitation> "EDINT Shared Vehicle Systems Ontology. EDINT. Revision: v0.1.1."@en ,
-                                                                                               "Ontología EDINT de Sistemas de Vehículos Compartidos. EDINT. Revisión: v0.1.1."@es ;
+                                              <http://purl.org/dc/terms/bibliographicCitation> "EDINT Shared Vehicle Systems Ontology. EDINT. Revision: v0.1.2."@en ,
+                                                                                               "Ontología EDINT de Sistemas de Vehículos Compartidos. EDINT. Revisión: v0.1.2."@es ;
                                               <http://purl.org/dc/terms/created> "2026-05-18"^^xsd:date ;
                                               <http://purl.org/dc/terms/creator> _:genid1 ,
                                                                                  _:genid2 ,
@@ -19,9 +19,9 @@
                                                                                  _:genid4 ;
                                               <http://purl.org/dc/terms/description> "La ontología de Vehículos Compartidos representa los datos de sistemas de vehículos compartidos. Los modelos de sistemas representados incluyen: (1) Basados en estaciones con sensores en sus anclajes y (2) Libres, es decir aquellos sistemas que permiten que el vehículo se encuentre en algún lugar de aparcamiento permitido y que son ubicados a través de sus datos geoespaciales. Además, se representan datos de los trayectos realizados por estos vehículos incluyendo el punto de origen y de destino."@es ,
                                                                                      "The Shared Vehicles ontology represents data from shared vehicle systems. The system models represented include: (1) Station-based systems with sensors at their docking points and (2) Free-floating systems, that is, those systems that allow the vehicle to be located in a permitted parking spot and are identified through their geospatial data. In addition, data on the journeys made by these vehicles, including their origin and destination points, are represented."@en ;
-                                              <http://purl.org/dc/terms/issued> "2026-09-17"^^xsd:date ;
+                                              <http://purl.org/dc/terms/issued> "2026-12-03"^^xsd:date ;
                                               <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
-                                              <http://purl.org/dc/terms/modified> "2026-09-17"^^xsd:date ;
+                                              <http://purl.org/dc/terms/modified> "2026-12-03"^^xsd:date ;
                                               <http://purl.org/dc/terms/publisher> _:genid5 ;
                                               <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica> ;
                                               <http://purl.org/dc/terms/title> "EDINT Shared Vehicle Systems Ontology"@en ,
@@ -34,8 +34,8 @@ Además, se representan datos de los trayectos realizados por estos vehículos i
 In addition, data on the journeys made by these vehicles, including their origin and destination points, are represented."""@en ;
                                               rdfs:label "Shared Vehicles"@en ,
                                                          "Vehículos Compartidos"@es ;
-                                              owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos/releases/tag/v0.1.0> ;
-                                              owl:versionInfo "0.1.1" ;
+                                              owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos/releases/tag/v0.1.1> ;
+                                              owl:versionInfo "0.1.2" ;
                                               <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos> ;
                                               <https://schema.org/creativeWorkStatus> "Ontology Specification"@en ;
                                               <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" ;

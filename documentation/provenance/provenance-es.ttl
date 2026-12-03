@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
-<https://edint.es/def/vehiculos-compartidos/0.1.1> a prov:Entity;
+<https://edint.es/def/vehiculos-compartidos/0.1.2> a prov:Entity;
 	 dc:title "Ontología EDINT de Sistemas de Vehículos Compartidos";
 	 prov:wasAttributedTo :agent0;
 	 prov:wasAttributedTo :agent1;
@@ -10,7 +10,7 @@
 	 prov:wasAttributedTo :agent3;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
 	 prov:specializationOf <https://edint.es/def/vehiculos-compartidos>;
-	 prov:wasRevisionOf <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos/releases/tag/v0.1.0>;
+	 prov:wasRevisionOf <https://github.com/EDINT-Ontologia/edint-ontologia-vehiculos-compartidos/releases/tag/v0.1.1>;
 	 prov:wasGeneratedAt "2026-05-18";
 .
 :agent0 a prov:Agent; foaf:name "Daniel Doña".
