@@ -4,7 +4,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix edintvehcom: <https://edint.es/def/vehiculos-compartidos#> .
 @prefix old: <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica#> .
-@prefix schema: <http://schema.org/> .
+@prefix schema: <https://schema.org/> .
 
 # Alineamiento entre la ontología anterior <http://vocab.ciudadesabiertas.es/def/transporte/bicicleta-publica>
 # y la Ontología EDINT de Vehículos Compartidos <https://edint.es/def/vehiculos-compartidos>.

@@ -287,15 +287,15 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
-    <!-- http://schema.org/domainIncludes -->
+    <!-- https://schema.org/domainIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/domainIncludes"/>
     
 
 
-    <!-- http://schema.org/rangeIncludes -->
+    <!-- https://schema.org/rangeIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/rangeIncludes"/>
     
 
 
@@ -372,10 +372,10 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
-    <!-- http://schema.org/manufacturer -->
+    <!-- https://schema.org/manufacturer -->
 
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer">
-        <rdfs:range rdf:resource="http://schema.org/Organization"/>
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer">
+        <rdfs:range rdf:resource="https://schema.org/Organization"/>
         <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
         <rdfs:label xml:lang="en">manufacturer</rdfs:label>
     </owl:ObjectProperty>
@@ -648,7 +648,7 @@ In addition, data on the journeys made by these vehicles, including their origin
 
     <owl:ObjectProperty rdf:about="https://edint.es/def/vehiculos-compartidos#operatedBy">
         <rdfs:domain rdf:resource="https://edint.es/def/vehiculos-compartidos#SharedVehicleStation"/>
-        <rdfs:range rdf:resource="http://schema.org/Organization"/>
+        <rdfs:range rdf:resource="https://schema.org/Organization"/>
         <rdfs:comment xml:lang="es">Relación entre una estación de vehículos compartidos y la organización que la opera.</rdfs:comment>
         <rdfs:comment xml:lang="en">Relationship between a vehicle-sharing station and the organization that operates it.</rdfs:comment>
         <rdfs:label xml:lang="es">operado por</rdfs:label>
@@ -763,9 +763,9 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
-    <!-- http://schema.org/endDate -->
+    <!-- https://schema.org/endDate -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/endDate">
+    <owl:DatatypeProperty rdf:about="https://schema.org/endDate">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="es">La fecha y hora de finalización de
 	una incidencia (en formato fecha ISO 8601)</rdfs:comment>
@@ -777,9 +777,9 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
-    <!-- http://schema.org/startDate -->
+    <!-- https://schema.org/startDate -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/startDate">
+    <owl:DatatypeProperty rdf:about="https://schema.org/startDate">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="es">La fecha y hora de inicio de una incidencia (en formato fecha ISO 8601).</rdfs:comment>
         <rdfs:comment xml:lang="en">The start date and time of an incidence (in ISO 8601 date format).</rdfs:comment>
@@ -929,9 +929,9 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
-    <!-- http://schema.org/Organization -->
+    <!-- https://schema.org/Organization -->
 
-    <owl:Class rdf:about="http://schema.org/Organization">
+    <owl:Class rdf:about="https://schema.org/Organization">
         <rdfs:comment xml:lang="es">Representa un conjunto de personas organizadas en una comunidad u otra estructura social, comercial o política.</rdfs:comment>
         <rdfs:comment xml:lang="en">Represents a collection of people organized together into a community or other social, commercial or political structure.</rdfs:comment>
         <rdfs:label xml:lang="es">Organización</rdfs:label>

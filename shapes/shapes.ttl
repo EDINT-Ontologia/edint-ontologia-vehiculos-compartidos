@@ -104,7 +104,7 @@
     sh:name "(expected) start date"@en,
         "fecha de inicio (prevista)"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/startDate> ;
+    sh:path <https://schema.org/startDate> ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#1edec7068d03129d92604b36356d00db> sh:nodeKind sh:Literal .
@@ -123,7 +123,7 @@
     sh:name "end date"@en,
         "fecha de fin"@es ;
     sh:nodeKind sh:Literal ;
-    sh:path <http://schema.org/endDate> ;
+    sh:path <https://schema.org/endDate> ;
     sh:pattern "-?([1-9][0-9]{3,}|0[0-9]{3})-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])T(([01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](\\.[0-9]+)?|(24:00:00(\\.0+)?))(Z|(\\+|-)((0[0-9]|1[0-3]):[0-5][0-9]|14:00))?" .
 
 <https://astrea.linkeddata.es/shapes#2b6823bca04741bae8cba8a34159f718> rdfs:label "Relationship between a station and a concept of the taxonomy of states of a station, for example operational or non-operational."@en,
@@ -409,11 +409,11 @@
 <https://astrea.linkeddata.es/shapes#e4f8f8b501b2ca66a414aa9bc2ee33cf> a sh:PropertyShape ;
     rdfs:label "The manufacturer of the product."@en,
         "manufacturer"@en ;
-    sh:class <http://schema.org/Organization> ;
+    sh:class <https://schema.org/Organization> ;
     sh:description "The manufacturer of the product."@en ;
     sh:name "manufacturer"@en ;
     sh:nodeKind sh:BlankNodeOrIRI ;
-    sh:path <http://schema.org/manufacturer> .
+    sh:path <https://schema.org/manufacturer> .
 
 <https://astrea.linkeddata.es/shapes#e61935f1cc0fbdc80be67c061e1cbf71> a sh:NodeShape ;
     rdfs:label "Observation"@en ;
@@ -525,7 +525,7 @@
     sh:name "Organization"@en,
         "Organización"@es ;
     sh:nodeKind sh:IRI ;
-    sh:targetClass <http://schema.org/Organization> .
+    sh:targetClass <https://schema.org/Organization> .
 
 <https://astrea.linkeddata.es/shapes#ffeaf0d3664c31215f614a64f5bb45a5> a sh:NodeShape ;
     rdfs:label "Concept"@en,
@@ -778,7 +778,7 @@
         "operated by"@en,
         "Relación entre una estación de vehículos compartidos y la organización que la opera."@es,
         "operado por"@es ;
-    sh:class <http://schema.org/Organization> ;
+    sh:class <https://schema.org/Organization> ;
     sh:description "Relationship between a vehicle-sharing station and the organization that operates it."@en,
         "Relación entre una estación de vehículos compartidos y la organización que la opera."@es ;
     sh:name "operated by"@en,

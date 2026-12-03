@@ -13,8 +13,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:vocab="https://w3id.org/widoco/vocab#"
-     xmlns:schema="https://schema.org/"
-     xmlns:schema1="http://schema.org/">
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/vehiculos-compartidos">
         <owl:versionIRI rdf:resource="https://edint.es/def/vehiculos-compartidos/0.1.1"/>
         <terms:abstract xml:lang="en">El propósito de esta ontología es el de representar los datos de sistemas de vehículos compartidos. Los modelos de sistemas representados incluyen: (1)  Basados en estaciones con sensores en sus anclajes y (2) Libres, es decir aquellos sistemas que permiten que el vehículo se encuentre en algún lugar de aparcamiento permitido y que son ubicados a través de sus datos geoespaciales. </terms:abstract>
@@ -315,20 +314,6 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
-    <!-- http://schema.org/domainIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
-    
-
-
-    <!-- http://schema.org/rangeIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
-    
-
-
     <!-- http://www.w3.org/2004/02/skos/core#definition -->
 
 
@@ -507,17 +492,6 @@ In addition, data on the journeys made by these vehicles, including their origin
 
 
     <owl:ObjectProperty rdf:about="http://qudt.org/schema/qudt/unitFor"/>
-    
-
-
-    <!-- http://schema.org/manufacturer -->
-
-
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer">
-        <rdfs:range rdf:resource="http://schema.org/Organization"/>
-        <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
-        <rdfs:label xml:lang="en">manufacturer</rdfs:label>
-    </owl:ObjectProperty>
     
 
 
@@ -807,7 +781,7 @@ In addition, data on the journeys made by these vehicles, including their origin
 
     <owl:ObjectProperty rdf:about="https://edint.es/def/vehiculos-compartidos#operatedBy">
         <rdfs:domain rdf:resource="https://edint.es/def/vehiculos-compartidos#SharedVehicleStation"/>
-        <rdfs:range rdf:resource="http://schema.org/Organization"/>
+        <rdfs:range rdf:resource="https://schema.org/Organization"/>
         <rdfs:comment xml:lang="es">Relación entre una estación de vehículos compartidos y la organización que la opera.</rdfs:comment>
         <rdfs:comment xml:lang="en">Relationship between a vehicle-sharing station and the organization that operates it.</rdfs:comment>
         <rdfs:label xml:lang="es">operado por</rdfs:label>
@@ -916,6 +890,17 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
+    <!-- https://schema.org/manufacturer -->
+
+
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer">
+        <rdfs:range rdf:resource="https://schema.org/Organization"/>
+        <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
+        <rdfs:label xml:lang="en">manufacturer</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -925,35 +910,6 @@ In addition, data on the journeys made by these vehicles, including their origin
      -->
 
 
-    
-
-
-    <!-- http://schema.org/endDate -->
-
-
-    <owl:DatatypeProperty rdf:about="http://schema.org/endDate">
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-        <rdfs:comment xml:lang="es">La fecha y hora de finalización de
-	una incidencia (en formato fecha ISO 8601)</rdfs:comment>
-        <rdfs:comment xml:lang="en">The end date and time of an incidence (in ISO 8601 date format).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
-        <rdfs:label xml:lang="en">end date</rdfs:label>
-        <rdfs:label xml:lang="es">fecha de fin</rdfs:label>
-    </owl:DatatypeProperty>
-    
-
-
-    <!-- http://schema.org/startDate -->
-
-
-    <owl:DatatypeProperty rdf:about="http://schema.org/startDate">
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-        <rdfs:comment xml:lang="es">La fecha y hora de inicio de una incidencia (en formato fecha ISO 8601).</rdfs:comment>
-        <rdfs:comment xml:lang="en">The start date and time of an incidence (in ISO 8601 date format).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
-        <rdfs:label xml:lang="en">(expected) start date</rdfs:label>
-        <rdfs:label xml:lang="es">fecha de inicio (prevista)</rdfs:label>
-    </owl:DatatypeProperty>
     
 
 
@@ -1054,6 +1010,35 @@ In addition, data on the journeys made by these vehicles, including their origin
     
 
 
+    <!-- https://schema.org/endDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/endDate">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="es">La fecha y hora de finalización de
+	una incidencia (en formato fecha ISO 8601)</rdfs:comment>
+        <rdfs:comment xml:lang="en">The end date and time of an incidence (in ISO 8601 date format).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="en">end date</rdfs:label>
+        <rdfs:label xml:lang="es">fecha de fin</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://schema.org/startDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/startDate">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="es">La fecha y hora de inicio de una incidencia (en formato fecha ISO 8601).</rdfs:comment>
+        <rdfs:comment xml:lang="en">The start date and time of an incidence (in ISO 8601 date format).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="en">(expected) start date</rdfs:label>
+        <rdfs:label xml:lang="es">fecha de inicio (prevista)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -1104,18 +1089,6 @@ In addition, data on the journeys made by these vehicles, including their origin
 
     <owl:Class rdf:about="http://qudt.org/schema/qudt/Unit">
         <rdfs:subClassOf rdf:resource="http://qudt.org/schema/qudt/Concept"/>
-    </owl:Class>
-    
-
-
-    <!-- http://schema.org/Organization -->
-
-
-    <owl:Class rdf:about="http://schema.org/Organization">
-        <rdfs:comment xml:lang="es">Representa un conjunto de personas organizadas en una comunidad u otra estructura social, comercial o política.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Represents a collection of people organized together into a community or other social, commercial or political structure.</rdfs:comment>
-        <rdfs:label xml:lang="es">Organización</rdfs:label>
-        <rdfs:label xml:lang="en">Organization</rdfs:label>
     </owl:Class>
     
 
@@ -1488,6 +1461,18 @@ In addition, data on the journeys made by these vehicles, including their origin
         <rdfs:comment xml:lang="es">Parte de un trayecto definido por unas coordenadas y una fecha y hora.</rdfs:comment>
         <rdfs:label xml:lang="es">Punto de paso</rdfs:label>
         <rdfs:label xml:lang="en">Waypoint</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Organization -->
+
+
+    <owl:Class rdf:about="https://schema.org/Organization">
+        <rdfs:comment xml:lang="es">Representa un conjunto de personas organizadas en una comunidad u otra estructura social, comercial o política.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Represents a collection of people organized together into a community or other social, commercial or political structure.</rdfs:comment>
+        <rdfs:label xml:lang="es">Organización</rdfs:label>
+        <rdfs:label xml:lang="en">Organization</rdfs:label>
     </owl:Class>
     
 
